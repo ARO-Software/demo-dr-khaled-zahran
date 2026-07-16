@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>عيادة الدكتور خالد زهران لطب الأسنان — زراعة وتجميل الأسنان في الجبيهة، عمّان</title>
+<meta name="description" content="عيادة الدكتور خالد زهران لطب الأسنان في الجبيهة، عمّان — زراعة الأسنان، ابتسامة هوليوود، التبييض، التقويم وعلاج العصب بأحدث التقنيات. احجز موعدك عبر واتساب." />
+<meta name="theme-color" content="#08323b" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@300;500;600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --ink:#08323b;
+  --teal:#0e7a85;
+  --teal-deep:#0b5560;
+  --aqua:#17aebe;
+  --aqua-soft:#dcecec;
+  --paper:#f3f7f6;
+  --paper-2:#ffffff;
+  --mist:#e7f1f0;
+  --sand:#c99a5b;
+  --sand-soft:#f0e2cd;
+  --line:rgba(8,50,59,.12);
+  --shadow-sm:0 2px 10px rgba(8,50,59,.06);
+  --shadow-md:0 14px 40px -12px rgba(8,50,59,.22);
+  --shadow-lg:0 30px 70px -25px rgba(8,50,59,.35);
+  --r:18px;
+  --r-lg:26px;
+  --header-h:74px;
+  --maxw:1180px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  overflow-x:hidden;
+  text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:"Tajawal",sans-serif;line-height:1.2;margin:0;font-weight:800;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block;height:auto}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--aqua);outline-offset:3px;border-radius:6px}
+
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:20px}
+.eyebrow{
+  font-family:"Manrope",sans-serif;font-weight:600;font-size:.72rem;
+  letter-spacing:.28em;text-transform:uppercase;color:var(--teal);
+  display:inline-flex;align-items:center;gap:.6em;direction:ltr;
+}
+.eyebrow.ar{font-family:"IBM Plex Sans Arabic";direction:rtl;letter-spacing:.12em;font-weight:600}
+.eyebrow::before{content:"";width:26px;height:1.5px;background:linear-gradient(90deg,var(--aqua),transparent);display:inline-block}
+
+/* ---------- section rhythm ---------- */
+.section{padding-block:clamp(56px,9vw,104px)}
+.section-head{max-width:640px;margin-bottom:clamp(30px,5vw,52px)}
+.section-head .kicker{margin-bottom:16px}
+.section-head h2{font-size:clamp(1.9rem,6vw,3rem);color:var(--ink)}
+.section-head p{margin-top:16px;color:#456;font-size:clamp(1rem,2.6vw,1.12rem);max-width:56ch}
+.care-line{display:flex;align-items:center;gap:10px;margin-top:20px}
+.care-line span{height:1.5px;flex:1;max-width:120px;background:linear-gradient(90deg,var(--aqua),rgba(23,174,190,0))}
+.care-line b{width:7px;height:7px;transform:rotate(45deg);background:var(--sand);display:block}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.6em;
+  min-height:52px;padding:0 28px;border-radius:100px;font-family:"Tajawal";
+  font-weight:700;font-size:1.02rem;cursor:pointer;border:1.5px solid transparent;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .3s,color .3s;
+  will-change:transform;white-space:nowrap;
+}
+.btn svg{width:20px;height:20px;flex:0 0 auto}
+.btn-primary{background:linear-gradient(135deg,var(--teal),var(--teal-deep));color:#fff;box-shadow:0 12px 26px -10px rgba(14,122,133,.7)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 20px 34px -10px rgba(14,122,133,.75)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-2px)}
+.btn-light{background:#fff;color:var(--teal-deep);box-shadow:var(--shadow-sm)}
+.btn-light:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:fixed;inset-block-start:0;inset-inline:0;z-index:60;height:var(--header-h);
+  display:flex;align-items:center;
+  transition:height .35s var(--ease),background .35s,box-shadow .35s,backdrop-filter .35s;
+}
+.site-header.scrolled{
+  height:60px;background:rgba(243,247,246,.82);
+  backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);
+  box-shadow:0 1px 0 var(--line),0 10px 30px -20px rgba(8,50,59,.4);
+}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:42px;height:42px;flex:0 0 auto;transition:transform .4s var(--ease)}
+.brand:hover .mark{transform:rotate(-6deg) scale(1.05)}
+.brand .txt{display:flex;flex-direction:column;line-height:1.15}
+.brand .name{font-family:"Tajawal";font-weight:800;font-size:1.06rem;color:var(--ink)}
+.brand .sub{font-size:.7rem;color:var(--teal);font-weight:500;letter-spacing:.02em}
+.site-header.hero-mode .brand .name{color:#fff}
+.site-header.hero-mode .brand .sub{color:#bfe6e8}
+.site-header.hero-mode.scrolled .brand .name{color:var(--ink)}
+.site-header.hero-mode.scrolled .brand .sub{color:var(--teal)}
+
+.nav{display:none;align-items:center;gap:30px}
+.nav a{font-size:.95rem;font-weight:500;color:var(--ink);position:relative;padding-block:6px;transition:color .25s}
+.nav a::after{content:"";position:absolute;inset-block-end:0;inset-inline-start:0;width:0;height:2px;background:var(--teal);transition:width .3s var(--ease)}
+.nav a:hover{color:var(--teal)}.nav a:hover::after{width:100%}
+.site-header.hero-mode:not(.scrolled) .nav a{color:#eaf6f6}
+.site-header.hero-mode:not(.scrolled) .nav a:hover{color:#fff}
+.header-cta{display:none}
+.header-cta .btn{min-height:44px;padding:0 20px;font-size:.95rem}
+
+/* mobile menu button */
+.menu-btn{
+  display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:46px;height:46px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.6);
+  cursor:pointer;align-items:center;
+}
+.menu-btn span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .3s,opacity .3s}
+.site-header.hero-mode:not(.scrolled) .menu-btn{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3)}
+.site-header.hero-mode:not(.scrolled) .menu-btn span{background:#fff}
+.menu-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn.open span:nth-child(2){opacity:0}
+.menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+.mobile-nav{
+  position:fixed;inset-block-start:0;inset-inline:0;z-index:55;
+  background:var(--ink);color:#fff;padding:calc(var(--header-h) + 16px) 24px 40px;
+  transform:translateY(-100%);transition:transform .5s var(--ease);
+  display:flex;flex-direction:column;gap:6px;
+}
+.mobile-nav.open{transform:translateY(0)}
+.mobile-nav a{font-family:"Tajawal";font-weight:700;font-size:1.5rem;padding:14px 4px;border-bottom:1px solid rgba(255,255,255,.1);color:#eaf6f6}
+.mobile-nav a:last-of-type{border-bottom:none}
+.mobile-nav .btn{margin-top:20px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;isolation:isolate;overflow:hidden}
+.hero-media{position:absolute;inset:0;z-index:-2}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.hero-media::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(180deg,rgba(8,50,59,.55) 0%,rgba(8,50,59,.15) 32%,rgba(8,50,59,.55) 68%,rgba(6,38,45,.96) 100%),
+    linear-gradient(300deg,rgba(11,85,96,.5),transparent 55%);
+}
+.hero-inner{position:relative;width:100%;padding-block:clamp(30px,10vh,64px) clamp(40px,7vh,70px)}
+.hero-eyebrow{color:#bfe6e8;margin-bottom:20px}
+.hero-eyebrow::before{background:linear-gradient(90deg,var(--aqua),transparent)}
+.hero h1{color:#fff;font-size:clamp(2.4rem,10vw,5rem);font-weight:900;letter-spacing:-.02em;max-width:16ch;text-wrap:balance}
+.hero h1 .hl{color:transparent;background:linear-gradient(120deg,#8fe3ea,#e9cfa0);-webkit-background-clip:text;background-clip:text}
+.hero p.lead{color:#dcecec;font-size:clamp(1.05rem,3.3vw,1.3rem);max-width:48ch;margin-top:22px;line-height:1.7}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-cta .btn{min-height:56px}
+.hero-trust{
+  display:flex;flex-wrap:wrap;gap:12px 22px;margin-top:38px;padding-top:26px;
+  border-top:1px solid rgba(255,255,255,.18);
+}
+.trust-item{display:flex;align-items:center;gap:10px;color:#eaf6f6;font-size:.92rem;font-weight:500}
+.trust-item svg{width:20px;height:20px;color:var(--aqua);flex:0 0 auto}
+.trust-item .stars{color:var(--sand);letter-spacing:2px;font-size:.95rem}
+.scroll-cue{
+  position:absolute;inset-block-end:16px;inset-inline-start:50%;transform:translateX(50%);z-index:3;
+  width:26px;height:42px;border:1.5px solid rgba(255,255,255,.5);border-radius:20px;display:flex;justify-content:center;padding-top:8px;
+}
+.scroll-cue::before{content:"";width:4px;height:8px;border-radius:4px;background:#fff;animation:scrollcue 1.8s var(--ease) infinite}
+@keyframes scrollcue{0%{opacity:0;transform:translateY(-4px)}30%{opacity:1}60%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+
+/* ---------- about ---------- */
+.about{background:var(--paper)}
+.about-grid{display:grid;gap:clamp(28px,5vw,56px);align-items:center}
+.about-figure{position:relative;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-lg)}
+.about-figure img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 30%}
+.about-badge{
+  position:absolute;inset-block-end:16px;inset-inline-start:16px;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(6px);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow-md);
+  display:flex;align-items:center;gap:12px;
+}
+.about-badge .num{font-family:"Tajawal";font-weight:900;font-size:1.7rem;color:var(--teal);line-height:1}
+.about-badge .lab{font-size:.78rem;color:#567;line-height:1.35}
+.about-body h2{font-size:clamp(1.8rem,5.5vw,2.7rem);color:var(--ink)}
+.about-body p{margin-top:18px;color:#3f5b60;font-size:clamp(1rem,2.6vw,1.1rem)}
+.about-points{display:grid;gap:14px;margin-top:26px}
+.about-points li{display:flex;gap:14px;align-items:flex-start}
+.about-points .ic{
+  width:42px;height:42px;flex:0 0 auto;border-radius:12px;display:grid;place-items:center;
+  background:var(--mist);color:var(--teal);
+}
+.about-points .ic svg{width:22px;height:22px}
+.about-points b{font-family:"Tajawal";font-weight:700;display:block;font-size:1.05rem;color:var(--ink)}
+.about-points small{color:#5a747a;font-size:.92rem;line-height:1.5}
+
+/* ---------- services ---------- */
+.services{background:linear-gradient(180deg,var(--mist),var(--paper))}
+.svc-grid{display:grid;gap:16px;grid-template-columns:1fr}
+.svc-card{
+  position:relative;background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);
+  padding:26px 24px;overflow:hidden;
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s;
+}
+.svc-card::before{
+  content:"";position:absolute;inset-block-start:0;inset-inline-end:0;width:0;height:3px;
+  background:linear-gradient(90deg,var(--aqua),var(--teal));transition:width .5s var(--ease);
+}
+.svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:transparent}
+.svc-card:hover::before{width:100%}
+.svc-ic{
+  width:54px;height:54px;border-radius:15px;display:grid;place-items:center;margin-bottom:18px;
+  background:var(--mist);color:var(--teal);transition:background .4s,color .4s,transform .4s var(--ease);
+}
+.svc-ic svg{width:28px;height:28px}
+.svc-card:hover .svc-ic{background:linear-gradient(135deg,var(--teal),var(--teal-deep));color:#fff;transform:scale(1.06) rotate(-4deg)}
+.svc-card h3{font-size:1.24rem;color:var(--ink)}
+.svc-card p{margin-top:10px;color:#5a747a;font-size:.97rem;line-height:1.65}
+.svc-card.signature{background:linear-gradient(160deg,var(--teal-deep),var(--ink));border-color:transparent;color:#fff}
+.svc-card.signature .svc-ic{background:rgba(255,255,255,.14);color:#8fe3ea}
+.svc-card.signature h3{color:#fff}
+.svc-card.signature p{color:#cfe6e8}
+.svc-card.signature .tag{
+  display:inline-block;margin-bottom:16px;font-family:"Manrope";font-weight:600;font-size:.66rem;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--ink);background:var(--sand);
+  padding:5px 12px;border-radius:100px;direction:ltr;
+}
+.svc-card.signature:hover .svc-ic{background:rgba(255,255,255,.22);transform:scale(1.06) rotate(-4deg)}
+
+/* ---------- gallery ---------- */
+.gallery{background:var(--ink);color:#fff}
+.gallery .section-head h2{color:#fff}
+.gallery .section-head p{color:#bcd6d8}
+.gallery .care-line b{background:var(--sand)}
+.gal-grid{display:grid;gap:14px;grid-template-columns:1fr}
+.gal-item{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-md)}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.gal-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(6,38,45,.6));opacity:0;transition:opacity .4s}
+.gal-item:hover img{transform:scale(1.08)}
+.gal-item:hover::after{opacity:1}
+.gal-item .cap{position:absolute;inset-block-end:16px;inset-inline-start:18px;z-index:2;font-family:"Tajawal";font-weight:700;color:#fff;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
+.gal-item:hover .cap{opacity:1;transform:translateY(0)}
+.gal-a{aspect-ratio:3/4}
+.gal-b{aspect-ratio:16/10}
+.gal-c{aspect-ratio:1/1}
+
+/* ---------- visit (hours+map) ---------- */
+.visit{background:var(--paper)}
+.visit-grid{display:grid;gap:26px}
+.hours-card{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(24px,5vw,36px);box-shadow:var(--shadow-sm)}
+.hours-card h3{font-size:1.5rem;margin-bottom:6px}
+.hours-card .addr{display:flex;gap:10px;align-items:flex-start;color:#5a747a;font-size:.95rem;margin-top:12px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.hours-card .addr svg{width:20px;height:20px;color:var(--teal);flex:0 0 auto;margin-top:2px}
+.hours-list{margin-top:16px}
+.hours-list li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:11px 0;border-bottom:1px solid rgba(8,50,59,.07)}
+.hours-list li:last-child{border-bottom:none}
+.hours-list .day{font-weight:600;color:var(--ink)}
+.hours-list .time{color:#5a747a;font-variant-numeric:tabular-nums;font-size:.95rem;direction:rtl}
+.hours-list li.closed .time{color:#c0555a;font-weight:600}
+.hours-list li.today{background:linear-gradient(90deg,var(--mist),transparent);margin-inline:-14px;padding-inline:14px;border-radius:12px}
+.hours-list li.today .day::after{content:"اليوم";font-family:"Manrope";display:inline-block;margin-inline-start:8px;font-size:.62rem;letter-spacing:.05em;background:var(--teal);color:#fff;padding:2px 8px;border-radius:100px;vertical-align:middle}
+.hours-cta{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px}
+.map-card{position:relative;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-md);min-height:320px;border:1px solid var(--line)}
+.map-card iframe{width:100%;height:100%;min-height:340px;border:0;display:block;filter:saturate(1.05)}
+
+/* ---------- contact ---------- */
+.contact{position:relative;background:linear-gradient(155deg,var(--teal-deep),var(--ink));color:#fff;overflow:hidden}
+.contact::before{content:"";position:absolute;inset-block-start:-30%;inset-inline-start:-10%;width:60%;height:120%;background:radial-gradient(circle,rgba(23,174,190,.28),transparent 65%);pointer-events:none}
+.contact .wrap{position:relative}
+.contact-inner{display:grid;gap:34px;align-items:center}
+.contact h2{font-size:clamp(2rem,7vw,3.2rem);color:#fff;text-wrap:balance}
+.contact .eyebrow{color:#8fe3ea}
+.contact .eyebrow::before{background:linear-gradient(90deg,var(--aqua),transparent)}
+.contact p.lead{margin-top:16px;color:#cfe6e8;font-size:clamp(1.02rem,2.8vw,1.15rem);max-width:44ch}
+.contact-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.contact-cta .btn{min-height:56px}
+.contact-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r-lg);padding:clamp(24px,5vw,34px);backdrop-filter:blur(8px)}
+.contact-line{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.contact-line:last-child{border-bottom:none}
+.contact-line .ic{width:46px;height:46px;flex:0 0 auto;border-radius:13px;display:grid;place-items:center;background:rgba(255,255,255,.1);color:#8fe3ea}
+.contact-line .ic svg{width:22px;height:22px}
+.contact-line .lab{font-size:.76rem;color:#9fc4c8;letter-spacing:.02em}
+.contact-line .val{font-family:"Tajawal";font-weight:700;font-size:1.08rem;color:#fff;direction:rtl}
+.contact-line a.val{transition:color .25s}.contact-line a.val:hover{color:#8fe3ea}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--ink);color:#cfe0e2;padding-block:44px}
+.footer-grid{display:flex;flex-direction:column;gap:26px}
+.footer-brand{display:flex;align-items:center;gap:12px}
+.footer-brand .mark{width:40px;height:40px}
+.footer-brand .name{font-family:"Tajawal";font-weight:800;color:#fff;font-size:1.05rem}
+.footer-brand .sub{font-size:.72rem;color:#8fb4b8}
+.footer-nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+.footer-nav a{font-size:.92rem;color:#a9c6c9;transition:color .25s}.footer-nav a:hover{color:#fff}
+.footer-bottom{display:flex;flex-direction:column;gap:8px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);font-size:.85rem;color:#8fb4b8}
+.footer-bottom .credit{font-family:"Manrope";font-weight:500;letter-spacing:.04em;color:#cfe0e2;direction:ltr}
+.footer-bottom .credit a{color:#8fe3ea;font-weight:600}
+.footer-bottom .credit a:hover{text-decoration:underline}
+
+/* ---------- floating whatsapp ---------- */
+.wa-float{
+  position:fixed;inset-block-end:20px;inset-inline-start:20px;z-index:50;
+  width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,#25d366,#1eae54);color:#fff;box-shadow:0 12px 28px -8px rgba(30,174,84,.6);
+  transform:translateY(120px);opacity:0;transition:transform .5s var(--ease),opacity .4s,box-shadow .3s;
+}
+.wa-float.show{transform:translateY(0);opacity:1}
+.wa-float:hover{box-shadow:0 16px 34px -8px rgba(30,174,84,.75)}
+.wa-float svg{width:30px;height:30px}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.55);opacity:0}}
+
+/* ---------- reveal motion ---------- */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal[data-d="1"]{transition-delay:.08s}
+.reveal[data-d="2"]{transition-delay:.16s}
+.reveal[data-d="3"]{transition-delay:.24s}
+.reveal[data-d="4"]{transition-delay:.32s}
+.hero .anim{opacity:0;transform:translateY(24px);animation:heroUp .9s var(--ease) forwards}
+.hero .anim[data-h="1"]{animation-delay:.15s}
+.hero .anim[data-h="2"]{animation-delay:.3s}
+.hero .anim[data-h="3"]{animation-delay:.45s}
+.hero .anim[data-h="4"]{animation-delay:.6s}
+.hero .anim[data-h="5"]{animation-delay:.75s}
+@keyframes heroUp{to{opacity:1;transform:none}}
+
+/* ---------- responsive ---------- */
+@media(min-width:620px){
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .gal-grid{grid-template-columns:1fr 1fr}
+  .gal-a{grid-row:span 2;aspect-ratio:3/4}
+  .gal-b{aspect-ratio:16/11}
+  .gal-c{aspect-ratio:16/11}
+}
+@media(min-width:900px){
+  :root{--header-h:82px}
+  .nav{display:flex}
+  .header-cta{display:inline-flex}
+  .menu-btn{display:none}
+  .about-grid{grid-template-columns:1fr 1fr}
+  .about-grid.rev .about-figure{order:2}
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .svc-card.signature{grid-column:span 1;grid-row:span 1}
+  .visit-grid{grid-template-columns:1fr 1.1fr}
+  .contact-inner{grid-template-columns:1fr 1fr}
+  .footer-grid{flex-direction:row;justify-content:space-between;align-items:center;flex-wrap:wrap}
+  .footer-bottom{flex-direction:row;justify-content:space-between;align-items:center}
+}
+@media(min-width:1100px){
+  .hero h1{font-size:clamp(3rem,6vw,5.2rem)}
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .reveal{opacity:1;transform:none}
+  .hero .anim{opacity:1;transform:none}
+  .scroll-cue,.wa-float::after{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- SVG symbol: tooth + spark logo mark -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="tooth" viewBox="0 0 48 48">
+    <defs>
+      <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#17aebe"/><stop offset="1" stop-color="#0b5560"/>
+      </linearGradient>
+    </defs>
+    <path fill="url(#tg)" d="M24 6.5c-4.6 0-6.9 2.7-10.8 2.7-3.1 0-5.7-1.6-8.2 1.1-2.1 2.3-1.6 6.6-.4 10.8 1 3.6 2.2 6.4 3 10.3.8 3.9.8 9.8 3.8 9.8 2.9 0 3.1-5.2 4.2-9.1.9-3.2 4.9-3.2 5.8 0 1.1 3.9 1.3 9.1 4.2 9.1 3 0 3-5.9 3.8-9.8.8-3.9 2-6.7 3-10.3 1.2-4.2 1.7-8.5-.4-10.8-2.5-2.7-5.1-1.1-8.2-1.1C30.9 9.2 28.6 6.5 24 6.5z"/>
+    <path fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity=".85" d="M24 16.5v6m0 0-2.6 2.6M24 22.5l2.6 2.6"/>
+    <circle cx="24" cy="15" r="1.7" fill="#fff"/>
+  </symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2m0 18.02h-.01c-1.52 0-3.01-.41-4.3-1.18l-.31-.18-3.19.84.85-3.11-.2-.32a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.23 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43-.14 0-.31-.01-.48-.01a.92.92 0 0 0-.66.31c-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29"/></symbol>
+</svg>
+
+<!-- HEADER -->
+<header class="site-header hero-mode" id="header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="عيادة الدكتور خالد زهران لطب الأسنان">
+      <svg class="mark" aria-hidden="true"><use href="#tooth"/></svg>
+      <span class="txt">
+        <span class="name">د. خالد زهران</span>
+        <span class="sub">عيادة طب الأسنان</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#about">العيادة</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#gallery">معرض</a>
+      <a href="#visit">المواعيد والموقع</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="https://wa.me/962795018886?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%B2%D9%87%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#wa"/></svg> احجز موعدك
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<nav class="mobile-nav" id="mobileNav" aria-label="قائمة الجوال">
+  <a href="#about">العيادة</a>
+  <a href="#services">خدماتنا</a>
+  <a href="#gallery">معرض الصور</a>
+  <a href="#visit">المواعيد والموقع</a>
+  <a href="#contact">تواصل معنا</a>
+  <a class="btn btn-primary" href="https://wa.me/962795018886?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%B2%D9%87%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener">
+    <svg aria-hidden="true"><use href="#wa"/></svg> احجز موعدك عبر واتساب
+  </a>
+</nav>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-label="مقدمة">
+  <div class="hero-media">
+    <img src="assets/photo-2.jpg" width="750" height="1000" fetchpriority="high" decoding="async" alt="الدكتور خالد زهران داخل غرفة العلاج في العيادة بإطلالة على عمّان" />
+  </div>
+  <div class="hero-inner">
+    <div class="wrap">
+      <p class="eyebrow ar hero-eyebrow anim" data-h="1">الجبيهة · عمّان · الأردن</p>
+      <h1 class="anim" data-h="2">نصنع ابتسامتك <span class="hl">بثقةٍ وعناية</span></h1>
+      <p class="lead anim" data-h="3">زراعةٌ وتجميلٌ وعلاجٌ للأسنان بأحدث التقنيات، على يد الدكتور خالد زهران — في أجواءٍ تُشعِرك بالراحة والاطمئنان من أول زيارة.</p>
+      <div class="hero-cta anim" data-h="4">
+        <a class="btn btn-primary" href="https://wa.me/962795018886?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%B2%D9%87%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#wa"/></svg> احجز موعدك
+        </a>
+        <a class="btn btn-light" href="#services">تعرّف على خدماتنا</a>
+      </div>
+      <div class="hero-trust anim" data-h="5">
+        <span class="trust-item"><span class="stars">★★★★★</span> 4.6 تقييم Google</span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> تعقيم كامل ومعايير أمان</span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4"/><circle cx="12" cy="12" r="3"/></svg> أحدث الأجهزة</span>
+      </div>
+    </div>
+  </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="wrap">
+    <div class="about-grid reveal">
+      <figure class="about-figure">
+        <img src="assets/photo-1.jpg" width="760" height="427" loading="lazy" decoding="async" alt="عيادة الدكتور خالد زهران لطب الأسنان" />
+        <figcaption class="about-badge">
+          <span class="num">4.6★</span>
+          <span class="lab">تقييم المرضى<br>على خرائط Google</span>
+        </figcaption>
+      </figure>
+      <div class="about-body">
+        <p class="eyebrow ar kicker">عن العيادة</p>
+        <h2>عنايةٌ دقيقة تبدأ من راحتك</h2>
+        <p>في عيادة الدكتور خالد زهران، نؤمن أن الابتسامة الجميلة تبدأ بثقةٍ وطمأنينة. نجمع بين خبرةٍ سريرية موثوقة وأحدث الأجهزة لنقدّم لك علاجًا دقيقًا وخاليًا من القلق — من الفحص الأول وحتى النتيجة النهائية.</p>
+        <ul class="about-points">
+          <li>
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span><b>طبيبٌ ذو خبرة</b><small>تشخيصٌ دقيق وخطة علاج واضحة تناسب حالتك واحتياجك.</small></span>
+          </li>
+          <li>
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span>
+            <span><b>تقنياتٌ حديثة</b><small>أجهزة متطورة لزراعةٍ وتجميلٍ بنتائج تدوم ودقةٍ عالية.</small></span>
+          </li>
+          <li>
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-7-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5.65-7 10-7 10z"/></svg></span>
+            <span><b>راحةٌ واطمئنان</b><small>بيئةٌ هادئة معقّمة بالكامل تجعل زيارتك تجربةً مريحة.</small></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow ar kicker">خدماتنا</p>
+      <h2>علاجاتٌ متكاملة لابتسامةٍ صحية</h2>
+      <p>من زراعة الأسنان إلى ابتسامة هوليوود، نقدّم رعايةً شاملة تحت سقفٍ واحد بأعلى معايير الجودة.</p>
+      <div class="care-line" aria-hidden="true"><span></span><b></b></div>
+    </div>
+    <div class="svc-grid">
+      <article class="svc-card signature reveal" data-d="1">
+        <span class="tag">تخصصنا</span>
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-3 0-4.5 1.8-7 1.8-2 0-3.7-1-5 .8C-1 6.6-.3 9.4.7 12.9c.6 2.3.7 6.6 2.6 6.6 1.8 0 1.9-3.5 2.7-6 .6-2 3-2 3.6 0"/><path d="M12 22V10M9 13l3-3 3 3M8 7h8"/></svg></div>
+        <h3>زراعة الأسنان</h3>
+        <p>بديلٌ دائم وطبيعي للأسنان المفقودة، بتقنياتٍ دقيقة تعيد الوظيفة والجمال بثباتٍ يدوم طويلًا.</p>
+      </article>
+      <article class="svc-card reveal" data-d="2">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.3 4.6.5-3.5 3.1 1 4.6L12 13.7 7.9 15.5l1-4.6L5.5 7.8l4.6-.5z"/><path d="M5 20h14"/></svg></div>
+        <h3>تجميل الأسنان وابتسامة هوليوود</h3>
+        <p>تصميم ابتسامةٍ متكاملة بعدساتٍ وقشورٍ خزفية تُناسب ملامح وجهك وتُبرز جمالك الطبيعي.</p>
+      </article>
+      <article class="svc-card reveal" data-d="3">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c-3 0-5 2-5 5 0 4-2 6-2 9a4 4 0 0 0 8 0 4 4 0 0 0 8 0c0-3-2-5-2-9 0-3-2-5-5-5z"/><path d="M9 8h.01"/></svg></div>
+        <h3>تبييض الأسنان</h3>
+        <p>تبييضٌ آمن بإشرافٍ طبي يُعيد لأسنانك بياضها الطبيعي ولمعانها بجلسةٍ واحدة فعّالة.</p>
+      </article>
+      <article class="svc-card reveal" data-d="1">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16M4 8v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8M8 8V6a4 4 0 0 1 8 0v2"/><path d="M9 12h6"/></svg></div>
+        <h3>تقويم الأسنان</h3>
+        <p>حلول تقويمٍ تقليدية وشفافة لابتسامةٍ متناسقة ومصطفّة تُناسب جميع الأعمار.</p>
+      </article>
+      <article class="svc-card reveal" data-d="2">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3 0-4.5 1.6-7 1.6-2.2 0-3.5 1.8-2.6 5C3.2 12.6 4 15 4.6 17c.5 1.8.6 4 1.9 4 1.4 0 1.4-3 2.2-5 .5-1.3 2.8-1.3 3.3 0 .8 2 .8 5 2.2 5 1.3 0 1.4-2.2 1.9-4 .6-2 1.4-4.4 2.2-7.4.9-3.2-.4-5-2.6-5-2.5 0-4-1.6-7-1.6z"/><circle cx="12" cy="10" r="2.2" fill="currentColor" stroke="none"/></svg></div>
+        <h3>حشوات تجميلية</h3>
+        <p>حشواتٌ بلون السن تُعيد الوظيفة والجمال معًا دون أيّ أثرٍ ظاهر ينتقص من ابتسامتك.</p>
+      </article>
+      <article class="svc-card reveal" data-d="3">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5L19.5 10H13z"/></svg></div>
+        <h3>علاج العصب</h3>
+        <p>علاجٌ دقيق وخالٍ من الألم يُخلّصك من الالتهاب ويحافظ على سنّك الطبيعي أطول فترة ممكنة.</p>
+      </article>
+      <article class="svc-card reveal" data-d="1">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-7-10a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 5.65-7 10-7 10z"/><path d="M12 8v5M9.5 10.5h5"/></svg></div>
+        <h3>طب أسنان عام ووقائي</h3>
+        <p>فحوصاتٌ وتنظيفٌ دوري وعلاجٌ للتسوّس يحمي ابتسامتك ويحافظ على صحتها على المدى الطويل.</p>
+      </article>
+      <article class="svc-card reveal" data-d="2" style="display:flex;flex-direction:column;justify-content:center;background:transparent;border-style:dashed">
+        <h3 style="font-size:1.2rem">لم تجد ما تبحث عنه؟</h3>
+        <p style="margin-bottom:18px">تواصل معنا وسنجيب على كل استفساراتك ونساعدك في اختيار العلاج المناسب.</p>
+        <a class="btn btn-ghost" href="https://wa.me/962795018886?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D9%84%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1" target="_blank" rel="noopener">استفسر الآن</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery" id="gallery">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow ar kicker" style="color:#8fe3ea">من داخل العيادة</p>
+      <h2>لمحةٌ عن أجوائنا</h2>
+      <p>مساحةٌ حديثة ومعقّمة، وفريقٌ يهتم بأدقّ التفاصيل لتخرج بابتسامةٍ تُسعدك.</p>
+      <div class="care-line" aria-hidden="true"><span></span><b></b></div>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal-item gal-a reveal" data-d="1">
+        <img src="assets/photo-2.jpg" width="750" height="1000" loading="lazy" decoding="async" alt="الدكتور خالد زهران في غرفة العلاج" />
+        <figcaption class="cap">غرفة العلاج</figcaption>
+      </figure>
+      <figure class="gal-item gal-b reveal" data-d="2">
+        <img src="assets/photo-1.jpg" width="760" height="427" loading="lazy" decoding="async" alt="عيادة الدكتور خالد زهران لطب الأسنان" />
+        <figcaption class="cap">العيادة</figcaption>
+      </figure>
+      <figure class="gal-item gal-c reveal" data-d="3">
+        <img src="assets/photo-3.jpg" width="860" height="860" loading="lazy" decoding="async" alt="خدمة زراعة الأسنان في عيادة الدكتور خالد زهران" />
+        <figcaption class="cap">زراعة الأسنان</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT: hours + map -->
+<section class="section visit" id="visit">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow ar kicker">المواعيد والموقع</p>
+      <h2>زُرنا في الجبيهة</h2>
+      <div class="care-line" aria-hidden="true"><span></span><b></b></div>
+    </div>
+    <div class="visit-grid">
+      <div class="hours-card reveal" data-d="1">
+        <h3>ساعات العمل</h3>
+        <p class="addr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          شارع يجوز 89، الجبيهة، عمّان، الأردن
+        </p>
+        <ul class="hours-list" id="hoursList">
+          <li data-day="1"><span class="day">الإثنين</span><span class="time">١٠:٠٠ص – ٦:٠٠م</span></li>
+          <li data-day="2"><span class="day">الثلاثاء</span><span class="time">١٠:٠٠ص – ٦:٠٠م</span></li>
+          <li data-day="3"><span class="day">الأربعاء</span><span class="time">١٠:٠٠ص – ٦:٠٠م</span></li>
+          <li data-day="4"><span class="day">الخميس</span><span class="time">١٠:٠٠ص – ٤:٠٠م</span></li>
+          <li data-day="5" class="closed"><span class="day">الجمعة</span><span class="time">مغلق</span></li>
+          <li data-day="6"><span class="day">السبت</span><span class="time">١٠:٠٠ص – ٦:٠٠م</span></li>
+          <li data-day="0"><span class="day">الأحد</span><span class="time">١٠:٠٠ص – ٦:٠٠م</span></li>
+        </ul>
+        <div class="hours-cta">
+          <a class="btn btn-primary" href="https://wa.me/962795018886?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%B2%D9%87%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg> احجز موعدك</a>
+          <a class="btn btn-ghost" href="https://maps.google.com/?cid=7846107298256013198" target="_blank" rel="noopener">الاتجاهات</a>
+        </div>
+      </div>
+      <div class="map-card reveal" data-d="2">
+        <iframe src="https://maps.google.com/maps?q=32.0284362,35.8686799&z=17&hl=ar&output=embed" loading="lazy" title="موقع عيادة الدكتور خالد زهران على الخريطة" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="contact-inner">
+      <div class="reveal">
+        <p class="eyebrow ar kicker">احجز موعدك</p>
+        <h2>ابتسامتك تبدأ برسالة</h2>
+        <p class="lead">راسلنا على واتساب واحجز موعدك في الوقت الذي يناسبك — سنردّ عليك بأسرع وقت ونجيب عن كل استفساراتك.</p>
+        <div class="contact-cta">
+          <a class="btn btn-light" href="https://wa.me/962795018886?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%B2%D9%87%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg> احجز عبر واتساب</a>
+          <a class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.3)" href="tel:+962795018886">اتصل بنا</a>
+        </div>
+      </div>
+      <div class="contact-card reveal" data-d="1">
+        <div class="contact-line">
+          <span class="ic"><svg aria-hidden="true"><use href="#wa"/></svg></span>
+          <span><span class="lab">واتساب / هاتف</span><a class="val" style="direction:ltr;display:block" href="tel:+962795018886">+962 7 9501 8886</a></span>
+        </div>
+        <div class="contact-line">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <span><span class="lab">العنوان</span><span class="val">شارع يجوز 89، الجبيهة، عمّان</span></span>
+        </div>
+        <div class="contact-line">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <span><span class="lab">ساعات العمل</span><span class="val">السبت – الخميس · الجمعة مغلق</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <a class="footer-brand" href="#top">
+      <svg class="mark" aria-hidden="true"><use href="#tooth"/></svg>
+      <span><span class="name">د. خالد زهران</span><br><span class="sub">عيادة طب الأسنان — الجبيهة، عمّان</span></span>
+    </a>
+    <nav class="footer-nav" aria-label="روابط سريعة">
+      <a href="#about">العيادة</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#gallery">معرض</a>
+      <a href="#visit">الموقع</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </div>
+  <div class="wrap">
+    <div class="footer-bottom">
+      <span>© 2026 عيادة الدكتور خالد زهران لطب الأسنان. جميع الحقوق محفوظة.</span>
+      <span class="credit">Demo by <a href="https://www.aro.solutions" target="_blank" rel="noopener">ARO Solutions</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="wa-float" id="waFloat" href="https://wa.me/962795018886?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D8%AE%D8%A7%D9%84%D8%AF%20%D8%B2%D9%87%D8%B1%D8%A7%D9%86" target="_blank" rel="noopener" aria-label="احجز عبر واتساب">
+  <svg aria-hidden="true"><use href="#wa"/></svg>
+</a>
+
+<script>
+(function(){
+  var header=document.getElementById('header');
+  var hero=document.querySelector('.hero');
+  var waFloat=document.getElementById('waFloat');
+  var menuBtn=document.getElementById('menuBtn');
+  var mobileNav=document.getElementById('mobileNav');
+
+  // sticky condense + hero color mode + wa float
+  function onScroll(){
+    var y=window.pageYOffset;
+    header.classList.toggle('scrolled', y>24);
+    waFloat.classList.toggle('show', y>460);
+    if(hero){
+      var past = y > (hero.offsetHeight - header.offsetHeight - 40);
+      header.classList.toggle('hero-mode', !past);
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // mobile menu
+  function closeMenu(){menuBtn.classList.remove('open');mobileNav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');document.body.style.overflow='';}
+  menuBtn.addEventListener('click',function(){
+    var open=menuBtn.classList.toggle('open');
+    mobileNav.classList.toggle('open',open);
+    menuBtn.setAttribute('aria-expanded',String(open));
+    document.body.style.overflow=open?'hidden':'';
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu);});
+
+  // highlight today's hours row
+  try{
+    var d=new Date().getDay();
+    var row=document.querySelector('#hoursList li[data-day="'+d+'"]');
+    if(row) row.classList.add('today');
+  }catch(e){}
+
+  // scroll reveal
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items=document.querySelectorAll('.reveal');
+  if(reduce || !('IntersectionObserver' in window)){
+    items.forEach(function(el){el.classList.add('in');});
+  }else{
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:.14,rootMargin:'0px 0px -8% 0px'});
+    items.forEach(function(el){io.observe(el);});
+  }
+})();
+</script>
+</body>
+</html>
